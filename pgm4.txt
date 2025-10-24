@@ -1,0 +1,2 @@
+This is a vtu gitlab ., here we are learning git clone .
+cloning is nothing but make a copy of remote repository to local machine.
